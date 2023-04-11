@@ -13,4 +13,4 @@ What is the CMOS?
 - CMOS VS ROM: The BIOS is a ROM chip on the motherboard which contains code that tells the CPU how to interact and control the other components in the computer. The CMOS is also a chip on the motherboard but is a RAM chip with volatile memory which stores information about the computer components and their settings.
 
 What is the CMOS battery?
--The CMOS battery is the battery used to power the CMOS. It can be used to clear the CMOS and restore the BIOS settings to its default state by removing the battery.
+- The CMOS battery is the battery used to power the CMOS. It can be used to clear the CMOS and restore the BIOS settings to its default state by removing the battery.
