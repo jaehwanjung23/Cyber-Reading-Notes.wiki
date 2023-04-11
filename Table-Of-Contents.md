@@ -1,3 +1,3 @@
 # Table of Contents
 1. [Startup Sequences and BIOS](https://github.com/jaehwanjung23/Cyber-Reading-Notes/wiki/Startup-Sequences-and-BIOS)
-
+2. [Ubuntu Linux]
