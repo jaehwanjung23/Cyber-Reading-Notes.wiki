@@ -2,3 +2,4 @@
 1. [Startup Sequences and BIOS](https://github.com/jaehwanjung23/Cyber-Reading-Notes/wiki/Startup-Sequences-and-BIOS)
 2. [Ubuntu Linux](https://github.com/jaehwanjung23/Cyber-Reading-Notes/wiki/Ubuntu-Linux)
 3. [Linux Command Line For Beginners](https://github.com/jaehwanjung23/Cyber-Reading-Notes/wiki/Linux-Command-Line-For-Beginners)
+4. [The WRT54GL](https://github.com/jaehwanjung23/Cyber-Reading-Notes/wiki/The-WRT54GL)
