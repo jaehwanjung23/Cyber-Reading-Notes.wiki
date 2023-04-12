@@ -10,5 +10,5 @@ The forward slash is used to navigate to a file starting from the root directory
 
 Explain what Linux is, using anything except English.
 - 
-![image](https://user-images.githubusercontent.com/58351858/231514871-61c1dc0a-a4ad-477d-839a-b7ff43da55f1.png)
+![image](https://user-images.githubusercontent.com/58351858/231514871-61c1dc0a-a4ad-477d-839a-b7ff43da55f1.png)  
 (Source: https://mynotesoracledba.medium.com/explain-about-linux-architecture-268a1d1d0b41)
