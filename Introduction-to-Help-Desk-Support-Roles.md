@@ -1,1 +1,4 @@
-The help desk professionals are the bridge between the consumer and the company.
+The help desk professionals are the bridge between the consumer and the company. Help desk technicians need a strong set of technical as well as soft skills. This is because ideally the help desk technician is able to resolve the issue, but if not they need a strong set of communication skills to leave a good impression on the customers. IT Technicians need to be able to recognize the problem and attempt to resolve the issue. Therefore, their primary skills are technical and problem solving. They also need soft skills such as communication, personal, writing, and training skills.
+
+![](https://www.pearsonitcertification.com/content/images/chap1_9780789752406/elementLinks/01fig02.jpg)
+(Source: https://www.pearsonitcertification.com/articles/article.aspx?p=2260779&seqNum=5)
