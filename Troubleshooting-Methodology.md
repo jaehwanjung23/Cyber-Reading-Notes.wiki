@@ -1,0 +1,7 @@
+When something is broken, the first step in trouble shooting should be identifying the problem. You want to understand the problem as much as possible. It is also a good practice to attempt duplicating the problem. Then you want to identify the symptoms. More often than not, multiple symptoms will occur at once and it is important to document all of them. You then want to ask question to the end user about the issue to collect as much information as possible. It is best practice to break the issue into smaller pieces by tackling each problem individually. 
+
+Start formulating a theory - from simplest to complex. You need to consider every possible scenario - even the edge cases. Test your theories and see if you need to escalate or call an expert. After identifying the issue, correct the issue with the least amount of impact on production. Just in case a plan can go wrong, formulate other back up plans.
+
+Implement the fix. Test if the fix has resolved the issue. Create preventative measures so that the problem doesn't arise in the future.
+
+Document the whole process - this is valuable information that can be used in the future if a problem rises again. It is recommended to create a data base of these documentations for future references. 
