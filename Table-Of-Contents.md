@@ -8,3 +8,4 @@
 7. [System Restore](https://github.com/jaehwanjung23/Cyber-Reading-Notes/wiki/How-to-Use-System-Restore-in-Windows)
 8. [Github & VSCode](https://github.com/jaehwanjung23/Cyber-Reading-Notes/wiki/GitHub-and-VSCODE)
 9. [Introduction to Help Desk Support Roles](https://github.com/jaehwanjung23/Cyber-Reading-Notes/wiki/Introduction-to-Help-Desk-Support-Roles)
+10. [Troubleshooting Methodology](https://github.com/jaehwanjung23/Cyber-Reading-Notes/wiki/Troubleshooting-Methodology)
