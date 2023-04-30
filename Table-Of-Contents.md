@@ -10,3 +10,4 @@
 9. [Introduction to Help Desk Support Roles](https://github.com/jaehwanjung23/Cyber-Reading-Notes/wiki/Introduction-to-Help-Desk-Support-Roles)
 10. [Troubleshooting Methodology](https://github.com/jaehwanjung23/Cyber-Reading-Notes/wiki/Troubleshooting-Methodology)
 11. [SMB Ports](https://github.com/jaehwanjung23/Cyber-Reading-Notes/wiki/What-is-an-SMB-Port%3F)
+12. [Windows Defender Security Center](https://github.com/jaehwanjung23/Cyber-Reading-Notes/wiki/Windows-Defender)
