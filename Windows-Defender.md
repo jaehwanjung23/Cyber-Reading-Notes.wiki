@@ -10,7 +10,7 @@ This section monitors device performance such as battery life and storage capaci
 This section is responsible for managing Windows Firewall settings. It also leads to network troubleshooting information, as well as details about its local network.
 
 # App & Browser Control
-Enables adjustments in settings of SmartScreen for apps and browsers, thereby keeping you informed about online warnings.
+Users can make adjustments in settings of SmartScreen for apps and browsers. This informs the users of any online warnings.
 
 # Family Options
 Family Options visualize the health and safety of your family's devices. It is also a parental control to adjust children device settings, manage online activity, and limit online purchases. 
