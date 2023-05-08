@@ -13,3 +13,9 @@ Data Recovery from a failed SSD
 Modern SSDs utilize TRIM, an Advanced Technology Attachment command that helps an OS know which data blocks it can clear. While it increases the performance of the SSD, it permanently erases the data upon deletion. 
 Many data recovery software solutions have recovery wizards that scan SSDs for deleted files and allow MSPs to restore partitions or individual files as needed. While some are free, many of the most successful applications are not—but they are a solid investment for MSPs wanting to recover data from defective hard drives. Alternatively, there are other operations that provide more intense and specialized recovery services. These companies hire tech professionals who decrypt SSDs and recover data using the most appropriate way for your unique SSD failure and drive manufacturer.
 
+# DBAN
+Darik's Boot And Nuke (DBAN) - free data destruction program that completely erases all the files on a hard drive. DBAN has to be burnt to a bootable device to run, as it cannot perform while on the OS because it completely erases everything.
+1. Download DBAN.
+2. Save the ISO to the computer.
+3. Burn DBAN to a disc or USB device
+4. Restart and boot into the bootable device.
