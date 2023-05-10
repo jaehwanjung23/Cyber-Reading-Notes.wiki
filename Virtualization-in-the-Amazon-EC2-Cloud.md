@@ -1,6 +1,6 @@
 # What Is Virtualization?
 Popularized by VMWare in 1999, virtualization allows users to virtualize a traditional computer with all its resources. Modern virtualization can create desktops, servers, and applications.  
-![a](https://www.joe0.com/wp-content/uploads/2017/06/word-image-2.png)
+![1](https://www.joe0.com/wp-content/uploads/2017/06/word-image-2.png)
 
 # Virtualization and the Amazon IaaS Cloud Service Model
 IaaS stands for Infrastructure as a Service. AWS provides IaaS in the form of EC2 (Elastic Compute Cloud). It provides virtual servers based on the Xen hypervisor.
