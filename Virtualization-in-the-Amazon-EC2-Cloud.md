@@ -12,3 +12,6 @@ Amazon Machine Image (AMI) is responsible for creating on-demand virtual machine
 
 ![d](https://www.joe0.com/wp-content/uploads/2017/06/word-image-5.png)
 The Above diagram shows the high-level architecture of Amazon EC2 and the relation of EC2 instances to availability zones in v arious regions. EC2 instances use storage through Ephemeral (temporary) or Elastic Block Storage snapshots that are stored in Amazon S3. 
+
+Source:
+https://www.joe0.com/2017/06/11/importance-of-virtualization-in-the-amazon-ec2-cloud/
