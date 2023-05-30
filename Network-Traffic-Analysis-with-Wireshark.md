@@ -51,3 +51,6 @@ The 7 layers of OSI model are:
    * Mail Services
 
    * Directory Services
+
+Network Layer, Data Link Layer, and Physical Layer are considered hardware layers.
+Session Layer, Presentation Layer, and Application Layer are considered software layers.
