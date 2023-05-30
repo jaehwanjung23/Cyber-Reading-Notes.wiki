@@ -54,3 +54,7 @@ The 7 layers of OSI model are:
 
 Network Layer, Data Link Layer, and Physical Layer are considered hardware layers.
 Session Layer, Presentation Layer, and Application Layer are considered software layers.
+
+Source: https://www.geeksforgeeks.org/layers-of-osi-model/#
+
+You can use the OSI model for troubleshooting by checking each layer and checking its functionalities.
