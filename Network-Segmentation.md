@@ -24,8 +24,16 @@ How many IP addresses are in the CIDR block 10.0.0.0/24?
 
 In your own words, describe network segmentation.
 
+* Network segmentation is the zoning of network space by using devices such as bridges, switches, and routers. 
+
 Network segmentation isn’t important as long as the network is using a well configured firewall. Do you agree? Why or why not?
+
+* There are limitations of firewall that can be supplemented by using network segmentation. Implementing network segmentation allows more security points beyond the firewall.
 
 What is a screened subnet?
 
+* A screened subnet includes subnetworks that are exposed to the public.
+
 Cameras, ID card scanners, locked doors and biometrics are just a few examples of what type of security?
+
+* Traditional physical security.
